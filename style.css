@@ -1,0 +1,52 @@
+body {
+    font-family: Arial,  sans-serif; /* Семейство шрифтов */
+    font-size: 11px; /* 11px в <p></p>  */
+    background-color: #f0f0f0; /* #f0f0f0 */
+    color: #333333; /* 333333 */
+}
+h1 {
+    color: #00a800; /* 00a800 */
+    font-size: 24px; /* 24 */
+    font-family: Georgia, serif; /* Семейство шрифтов */
+}
+}
+h1 {
+    animation: color-change 5s infinite /*Анимация2*/
+    front-size: 24px; /*Размер шрифта*/
+    font-family: Georgia, serif; /* Семейство шрифтов */
+}
+@keyframes color-change {
+ 0%   { color: black; }
+ 50%  { color: blue; }
+ 100% {color: black: }
+}
+h2 {
+    animation: color-change 3s infinite;
+    front-size: 24px; /*Размер шрифта*/
+    font-family: Georgia, serif; /* Семейство шрифтов */
+}
+@keyframes color-change {
+ 0%   { color: black; }
+ 50%  { color: blue; }
+ 100% {color: black: }
+ h3 {
+    animation: asd 5s infinite /*Анимация2*/
+    front-size: 24px; /*Размер шрифта*/
+    font-family: Georgia, serif; /* Семейство шрифтов */
+}
+@keyframes color-change {
+ 0%   { color: black; }
+ 50%  { color: blue; }
+ 100% {color: black: }
+ h4 {
+    animation: qwe 5s infinite /*Анимация2*/
+    front-size: 24px; /*Размер шрифта*/
+    font-family: Georgia, serif; /* Семейство шрифтов */
+}
+@keyframes color-change {
+ 0%   { color: black; }
+ 50%  { color: blue; }
+ 100% {color: black: }
+ }
+
+
